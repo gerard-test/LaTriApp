@@ -49,17 +49,17 @@ Estructura Modular Limpia: Código organizado de forma modular, manteniendo las 
 De acuerdo a la configuración del entorno local de desarrollo, el proyecto cuenta con la siguiente arquitectura de archivos:
 
 LATRIAPP/
-├── assets/                          # Recursos estáticos de la app
-│   ├── fef_logo.png                 # Logo oficial utilizado en Splash y Home
-│   ├── icon.png                     # Icono de la app
-│   └── splash-icon.png              # Icono de Splash de Expo
-├── screens/                         # Módulos de pantalla individuales
-│   ├── SplashScreen.js              # Lógica de bienvenida y temporizador automático
-│   └── HomeScreen.js                # Vista de datos e interactividad
-├── App.js                           # Enrutador y punto de entrada de la aplicación
-├── app.json                         # Configuración global del proyecto Expo
-├── package.json                     # Lista de dependencias del proyecto
-└── README.md                        # Documentación del repositorio (Este archivo)
+├── assets/                          
+│   ├── fef_logo.png                 
+│   ├── icon.png                     
+│   └── splash-icon.png              
+├── screens/                         
+│   ├── SplashScreen.js              
+│   └── HomeScreen.js                
+├── App.js                           
+├── app.json                         
+├── package.json                     
+└── README.md                        
 
 
 🚀 Cómo Ejecutar el Proyecto Localmente
