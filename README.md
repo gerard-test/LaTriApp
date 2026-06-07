@@ -100,8 +100,8 @@ En iOS (iPhone): Abre la aplicación de la Cámara nativa del teléfono, apunta 
 
 🧑‍💻 Estudiante
 
-Nombre: [Tu Nombre Completo]
+Nombre: Christian Tapia
 
-Materia: Desarrollo Móvil
+Materia: Programación para dispositivos móviles
 
 Fecha: Junio 2026
